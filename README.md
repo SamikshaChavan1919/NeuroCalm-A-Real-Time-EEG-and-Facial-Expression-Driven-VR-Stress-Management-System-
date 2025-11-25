@@ -107,7 +107,7 @@ You trained multiple models:
 * Multiclass classification
 * Improved performance
 
-### **3. SVM Model (Optimized for speed using sampling)**
+### **3. Random forest (Optimized for speed using sampling)**
 
 * High accuracy
 * Better boundary separation
